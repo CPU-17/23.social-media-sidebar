@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.socail-media img{
+    width: 50px;
+    padding: 10px 5px;
+    transition: .4s ease;
+}
+
+.socail-media img:hover{
+    transform: scale(1.1);
+}
+
+.border-bottom{
+    border-bottom: 1px solid #999;
+}
+
+.container{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.socail-media{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 40%;
+    background-color: #ddd;
+    border-radius: 5px;
+}
+
